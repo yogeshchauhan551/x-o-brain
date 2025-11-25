@@ -110,7 +110,7 @@ const StartPage = () => {
             <div className="absolute top-1/2 -right-8 text-xl star-twinkle opacity-70" style={{ animationDelay: '1s' }}>💫</div>
             
             {/* Cinematic bloom layer */}
-            <h1 className="text-7xl md:text-9xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent font-quicksand hero-glow drop-shadow-2xl bloom-pulse relative z-10">
+            <h1 className="text-7xl md:text-9xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent font-quicksand drop-shadow-2xl relative z-10">
               TicTacLegend
             </h1>
             
@@ -150,7 +150,7 @@ const StartPage = () => {
             }}
             onMouseEnter={playHoverSound}
             size="lg"
-            className="group relative h-20 px-16 text-3xl font-bold bg-gradient-to-r from-primary to-accent hover:scale-110 transition-all duration-300 button-glow-pulse overflow-hidden hologram-glass cinematic-depth"
+            className="group relative h-20 px-16 text-3xl font-bold bg-gradient-to-r from-primary to-accent hover:scale-110 transition-all duration-300 overflow-hidden hologram-glass cinematic-depth"
           >
             {/* Cinematic reflection sweep */}
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 shimmer-sweep" />
